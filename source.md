@@ -1,1 +1,1 @@
-# The test_package_template Reference
+# The My Package Reference
